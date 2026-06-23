@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment
+.env
+.env.*
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+.vite
+out
+
+# Coverage
+coverage
+
+# Cache
+.cache
+.parcel-cache
+.eslintcache
+
+# Editor directories
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
